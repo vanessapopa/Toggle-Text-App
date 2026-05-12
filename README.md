@@ -2,8 +2,8 @@
 A tiny static demo that shows a single React component which toggles the visibility of a short message.
 
 ## Preview
-
-
+<img width="294" height="155" alt="Screenshot 2026-05-11 at 11 41 11 PM" src="https://github.com/user-attachments/assets/f58a000d-1705-409c-b6f4-5272bf89c1e9" />
+<img width="286" height="241" alt="Screenshot 2026-05-11 at 11 41 25 PM" src="https://github.com/user-attachments/assets/545f891e-e57d-4c65-b83a-c2ef3fcec372" />
 
 ## Description
 This app renders a single interactive component that lets the user show or hide a short piece of text. The interface is a single button labeled either "Show Message" or "Hide Message" depending on the current state; clicking the button flips the visibility and updates the label. The visible message is the text "Hi there!".
